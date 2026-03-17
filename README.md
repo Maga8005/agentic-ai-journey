@@ -53,10 +53,18 @@ automáticamente los casos simples.
 ## 📝 Bitácora
 
 ### Semana 1 — Marzo 2026
-- [ ] Crear estructura del repo
-- [ ] Completar Curso 1 Vanderbilt (repaso CLAUDE.md)
-- [ ] Primer borrador de CLAUDE.md para el proyecto
-- [ ] Definir categorías de casos de soporte con el equipo
+- [x] Crear estructura del repo
+- [x] Primer borrador de CLAUDE.md para el proyecto
+- [x] Definir categorías de casos de soporte con el equipo
+- [ ] Completar Curso 1 Vanderbilt — Módulos 5 y 6 pendientes
+
+### Semana 2 — Marzo 2026
+- [x] Claude Code corriendo en local
+- [x] CLAUDE.md verificado — Claude lee el contexto correctamente
+- [x] Estructura inicial del proyecto creada con Claude Code
+- [x] Primer PR mergeado a main
+- [ ] Ver Módulo 5 — Subagentes y Git Worktrees
+- [ ] Ver Módulo 6 — Estructura de proyecto y tokens
 
 ---
 
